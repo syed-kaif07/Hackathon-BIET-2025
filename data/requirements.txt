@@ -1,0 +1,9 @@
+streamlit           # Web app interface
+PyMuPDF             # For PDF handling (import fitz)
+transformers        # Hugging Face model utilities
+torch               # Required for transformers
+accelerate          # For device_map and performance
+sentence-transformers  # For embeddings
+faiss-cpu           # For similarity search (CPU version)
+numpy               # Math operations
+requests            # API calls
